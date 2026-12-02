@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080716;
+  /* --foreground: #171717; */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-org: #eb5452;
+  --color-primary: #eb5452;
+  --color-secondary: #080716;
+  --color-header: #ff0084;
+  --color-org-light: #ffebe7;
+
+  /* --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono); */
+}
+
+/* @media (prefers-color-scheme: light) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+}
+
+/* 3D Wheel Styling */
+.wheel-3d-container {
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.wheel-3d-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.wheel-3d-frame {
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  width: calc(100% + 60px);
+  height: calc(100% + 60px);
+  z-index: 10;
+}
+
+.wheel-3d-stand {
+  position: absolute;
+  bottom: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+}
+
+.wheel-3d-needle {
+  position: absolute;
+  top: 0;
+  right: -20px;
+  z-index: 50;
+  transform: rotate(90deg);
+}
+
+.wheel-3d-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 50;
+}
+
+/* Smooth transitions for 3D wheel components */
+.wheel-3d-transition {
+  transition: all 0.3s ease-in-out;
+}
+
+/* 3D wheel canvas overlay */
+.wheel-3d-canvas {
+  position: relative;
+  z-index: 20;
+  border-radius: 50%;
+  background: transparent;
+}
+
+/* Background blur effects */
+.background-blur-left {
+  position: fixed;
+  top: 50%;
+  left: -300px;
+  transform: translateY(-50%);
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: #7300FF;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.background-blur-right {
+  position: fixed;
+  top: 50%;
+  right: -300px;
+  transform: translateY(-50%);
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: #7300FF;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* Fullscreen wheel centering */
+.wheel-container-wrapper:fullscreen {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 100vh !important;
+  width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-direction: column !important;
+}
+
+.wheel-container-wrapper:fullscreen .wheel-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: scale(1) !important;
+  height: auto !important;
+  width: 100% !important;
+}
+
+.wheel-container-wrapper:fullscreen .wheel-container>div {
+  margin: 0 !important;
+}
+
+.wheel-container-wrapper:-webkit-full-screen {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 100vh !important;
+  width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-direction: column !important;
+}
+
+.wheel-container-wrapper:-webkit-full-screen .wheel-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: scale(1) !important;
+  height: auto !important;
+  width: 100% !important;
+}
+
+.wheel-container-wrapper:-webkit-full-screen .wheel-container>div {
+  margin: 0 !important;
+}
+
+.wheel-container-wrapper:-moz-full-screen {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 100vh !important;
+  width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-direction: column !important;
+}
+
+.wheel-container-wrapper:-moz-full-screen .wheel-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: scale(1) !important;
+  height: auto !important;
+  width: 100% !important;
+}
+
+.wheel-container-wrapper:-moz-full-screen .wheel-container>div {
+  margin: 0 !important;
+}
+
+.wheel-container-wrapper:-ms-fullscreen {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 100vh !important;
+  width: 100vw !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex-direction: column !important;
+}
+
+.wheel-container-wrapper:-ms-fullscreen .wheel-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: scale(1) !important;
+  height: auto !important;
+  width: 100% !important;
+}
+
+.wheel-container-wrapper:-ms-fullscreen .wheel-container>div {
+  margin: 0 !important;
+}

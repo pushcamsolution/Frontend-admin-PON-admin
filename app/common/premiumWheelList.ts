@@ -1,0 +1,92 @@
+export const premiumWheelList = [
+    {
+        id: "black-ping",
+        name: "Black Ping",
+        description: "Black and pink premium wheel design",
+        thumbnail: "/wheel/premium/thumb/black-ping.png",
+    },
+    {
+        id: "black-red",
+        name: "Black Red",
+        description: "Black and red premium wheel design",
+        thumbnail: "/wheel/premium/thumb/black-red.png",
+    },
+    {
+        id: "black-white",
+        name: "Black White",
+        description: "Black and white premium wheel design",
+        thumbnail: "/wheel/premium/thumb/black-white.png",
+    },
+    {
+        id: "black",
+        name: "Black",
+        description: "Pure black premium wheel design",
+        thumbnail: "/wheel/premium/thumb/black.png",
+    },
+    {
+        id: "blue",
+        name: "Blue",
+        description: "Blue premium wheel design",
+        thumbnail: "/wheel/premium/thumb/blue.png",
+    },
+    {
+        id: "green-yellow",
+        name: "Green Yellow",
+        description: "Green and yellow premium wheel design",
+        thumbnail: "/wheel/premium/thumb/green-yellow.png",
+    },
+    {
+        id: "pink",
+        name: "Pink",
+        description: "Pink premium wheel design",
+        thumbnail: "/wheel/premium/thumb/pink.png",
+    },
+    {
+        id: "purple-pink",
+        name: "Purple Pink",
+        description: "Purple and pink premium wheel design",
+        thumbnail: "/wheel/premium/thumb/purple-pink.png",
+    },
+    {
+        id: "purple",
+        name: "Purple",
+        description: "Purple premium wheel design",
+        thumbnail: "/wheel/premium/thumb/purple.png",
+    },
+    {
+        id: "red-gold",
+        name: "Red Gold",
+        description: "Red and gold premium wheel design",
+        thumbnail: "/wheel/premium/thumb/red-gold.png",
+    },
+    {
+        id: "red-peach-blue",
+        name: "Red Peach Blue",
+        description: "Red, peach and blue premium wheel design",
+        thumbnail: "/wheel/premium/thumb/red-peach-blue.png",
+    },
+    {
+        id: "red",
+        name: "Red",
+        description: "Red premium wheel design",
+        thumbnail: "/wheel/premium/thumb/red.png",
+    },
+    {
+        id: "white-blue",
+        name: "White Blue",
+        description: "White and blue premium wheel design",
+        thumbnail: "/wheel/premium/thumb/white-blue.png",
+    },
+    {
+        id: "white-purple",
+        name: "White Purple",
+        description: "White and purple premium wheel design",
+        thumbnail: "/wheel/premium/thumb/white-purple.png",
+    },
+    {
+        id: "yellow",
+        name: "Yellow",
+        description: "Yellow premium wheel design",
+        thumbnail: "/wheel/premium/thumb/yellow.png",
+    },
+];
